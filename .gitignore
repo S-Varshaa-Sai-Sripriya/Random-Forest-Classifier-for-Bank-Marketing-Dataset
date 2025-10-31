@@ -1,0 +1,12 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+
+# Data and logs
+data/
+logs/
+models/
+
+data/
+rfclassifier/
+rfclassifier_venv/
